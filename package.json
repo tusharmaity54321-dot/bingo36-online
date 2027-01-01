@@ -1,0 +1,12 @@
+{
+  "name": "bingo36-online",
+  "version": "1.0.0",
+  "description": "Bingo 36 and Tiles Matching Race Multiplayer Game",
+  "main": "bingo36-tiles-race-neon.js",
+  "scripts": {
+    "start": "node bingo36-tiles-race-neon.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
